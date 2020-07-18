@@ -1,5 +1,5 @@
 # Home
-## Credits
+* Credits
 ***
 ## Docs
 *  Commands
