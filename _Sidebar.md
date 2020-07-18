@@ -2,7 +2,7 @@
 * Credits
 ***
 ## [Docs](https://github.com/metinsimsek61/smskBOT-translate/wiki/Docs)
-*  [Help Us To Translate]()
+*  [Help Us To Translate](https://github.com/metinsimsek61/smskBOT-translate/wiki/translate)
 *  [Commands]()
 *  [Server Settings]()
 *  [Moderation System]()
